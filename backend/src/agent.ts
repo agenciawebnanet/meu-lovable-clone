@@ -1,9 +1,9 @@
 import { metric } from '@vercel/functions';
-import { getConfig } from './env';
-import { createBranch, writeFile } from './github';
-import { planApp } from './planner';
-import { deployPreview } from './preview';
-import { buildFiles } from './template';
+import { getConfig } from './env.js';
+import { createBranch, writeFile } from './github.js';
+import { planApp } from './planner.js';
+import { deployPreview } from './preview.js';
+import { buildFiles } from './template.js';
 
 const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',

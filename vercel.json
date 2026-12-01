@@ -6,7 +6,8 @@
   "outputDirectory": "frontend/dist",
   "functions": {
     "api/agent.ts": {
-      "maxDuration": 60
+      "maxDuration": 60,
+      "includeFiles": "backend/src/**"
     }
   }
 }

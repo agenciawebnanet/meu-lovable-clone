@@ -1,4 +1,4 @@
-import type { Plan } from './planner';
+import type { Plan } from './planner.js';
 
 const ACCENTS: Record<string, { bg: string; text: string; button: string; chip: string }> = {
   indigo: {
