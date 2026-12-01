@@ -1,0 +1,28 @@
+{
+  "name": "meu-lovable-clone",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "npm run dev -w frontend",
+    "build": "npm run build -w frontend",
+    "typecheck": "npm run typecheck -w frontend && tsc --noEmit -p backend/tsconfig.json",
+    "preview": "npm run preview -w frontend"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.126",
+    "@vercel/functions": "^3.12.0",
+    "ai": "^7.0.184",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.9.3"
+  }
+}
